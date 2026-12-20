@@ -1,5 +1,5 @@
 # 👋 Hello everyone , 
-I am kashi, currently pursuing a Bachelor of Engineering in teh filed of AI and robotics. Intersected in CP , backend and Open Source. 
+I am kashi, currently pursuing a Bachelor of Engineering in the filed of AI and robotics. Intersected in CP , backend and Open Source. 
 
 # 🚀 TEACH 
 C++ || Python || JavaScript || Version Control || DSA 
